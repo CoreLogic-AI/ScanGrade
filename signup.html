@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#7055E8">
+
+    <title>Create Account | ScanGrade</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<main class="auth-page">
+
+    <!-- LEFT BRAND SECTION -->
+
+    <section class="brand-section">
+
+        <div class="brand-logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <span>ScanGrade</span>
+        </div>
+
+        <div class="brand-content">
+
+            <div class="brand-badge">
+                <i class="fa-solid fa-sparkles"></i>
+                SMART PAPER EVALUATION
+            </div>
+
+            <h1>
+                Start Your
+                <span>Smarter Journey.</span>
+            </h1>
+
+            <p>
+                Join ScanGrade and simplify examination management,
+                answer sheet evaluation, and student performance tracking.
+            </p>
+
+            <div class="feature-list">
+
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-file-circle-check"></i>
+                    </div>
+                    <div>
+                        <h3>Smart Paper Checking</h3>
+                        <p>Evaluate answer sheets efficiently.</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-chart-pie"></i>
+                    </div>
+                    <div>
+                        <h3>Performance Analytics</h3>
+                        <p>Understand student performance.</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <div>
+                        <h3>Save Valuable Time</h3>
+                        <p>Organize your checking workflow.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="brand-footer">
+            © 2026 ScanGrade. All rights reserved.
+        </div>
+
+    </section>
+
+
+    <!-- SIGNUP FORM SECTION -->
+
+    <section class="form-section">
+
+        <div class="auth-card">
+
+            <div class="mobile-logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                ScanGrade
+            </div>
+
+            <div class="welcome-text">
+
+                <span class="welcome-label">GET STARTED</span>
+
+                <h2>Create your account</h2>
+
+                <p>
+                    Join ScanGrade today. It only takes a minute.
+                </p>
+
+            </div>
+
+
+            <!-- SOCIAL SIGNUP -->
+
+            <button class="social-button" id="googleSignup">
+                <i class="fa-brands fa-google"></i>
+                Continue with Google
+            </button>
+
+            <button class="social-button" id="githubSignup">
+                <i class="fa-brands fa-github"></i>
+                Continue with GitHub
+            </button>
+
+
+            <div class="divider">
+                <span>OR SIGN UP WITH EMAIL</span>
+            </div>
+
+
+            <!-- SIGNUP FORM -->
+
+            <form id="signupForm">
+
+                <div class="input-group">
+
+                    <label for="fullName">Full name</label>
+
+                    <div class="input-wrapper">
+                        <i class="fa-regular fa-user"></i>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="signupEmail">Email address</label>
+
+                    <div class="input-wrapper">
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="signupEmail"
+                            placeholder="name@example.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="signupPassword">Password</label>
+
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="signupPassword"
+                            placeholder="Create a password"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="toggle-password"
+                            id="toggleSignupPassword"
+                        >
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="confirmPassword">Confirm password</label>
+
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm your password"
+                            autocomplete="new-password"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+
+                <div class="remember-row">
+
+                    <label>
+                        <input type="checkbox" id="terms" required>
+                        <span>I agree to the Terms and Privacy Policy.</span>
+                    </label>
+
+                </div>
+
+
+                <button type="submit" class="signin-button" id="signupButton">
+                    Create Account
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+                <p id="signupMessage" class="auth-message" role="status"></p>
+
+            </form>
+
+
+            <div class="signup-text">
+                Already have an account?
+                <a href="index.html">Sign in</a>
+            </div>
+
+
+            <div class="security-note">
+                <i class="fa-solid fa-shield-halved"></i>
+                Your information is securely protected.
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script type="module" src="signup.js"></script>
+
+</body>
+</html>
