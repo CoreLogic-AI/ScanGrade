@@ -108,7 +108,7 @@ googleLogin.addEventListener('click', async () => {
         const { error } = await supabase.auth.signInWithOAuth({
             provider: 'google',
             options: {
-                redirectTo: window.location.origin + '/dashboard.html'
+                redirectTo: window.location.origin + '/ScanGrade/dashboard.html'
             }
         });
 
