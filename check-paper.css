@@ -1,0 +1,364 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #7055e8;
+    --primary-dark: #5940c8;
+    --background: #f6f7fc;
+    --text: #202139;
+    --muted: #777b91;
+    --border: #e8e8f1;
+    --success: #16a36a;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+/* Top navigation */
+
+.topbar {
+    height: 75px;
+    background: white;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 7%;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.brand-icon {
+    background: var(--primary);
+    color: white;
+    width: 39px;
+    height: 39px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+}
+
+.back-link {
+    text-decoration: none;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.back-link:hover {
+    color: var(--primary);
+}
+
+/* Main page */
+
+.page-container {
+    max-width: 900px;
+    margin: 45px auto;
+    padding: 0 22px 60px;
+}
+
+.page-heading {
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--primary);
+    background: #eeeaff;
+    padding: 9px 13px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+}
+
+.page-heading h1 {
+    font-size: 34px;
+    font-weight: 800;
+    margin: 17px 0 9px;
+}
+
+.page-heading p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Upload cards */
+
+.upload-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 27px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(30, 25, 80, 0.035);
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.step-number {
+    width: 43px;
+    height: 43px;
+    border-radius: 13px;
+    background: #eeeaff;
+    color: var(--primary);
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+}
+
+.section-heading h2 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.section-heading p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* File upload */
+
+.upload-area {
+    min-height: 205px;
+    border: 2px dashed #c9c0f5;
+    background: #faf9ff;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    gap: 10px;
+    transition: 0.2s;
+    text-align: center;
+    padding: 20px;
+}
+
+.upload-area:hover {
+    background: #f2efff;
+    border-color: var(--primary);
+}
+
+.upload-icon {
+    width: 58px;
+    height: 58px;
+    background: #e9e3ff;
+    color: var(--primary);
+    border-radius: 18px;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.upload-area strong {
+    font-size: 15px;
+}
+
+.upload-area span:not(.upload-icon) {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.upload-area small {
+    font-size: 11px;
+    color: #999;
+}
+
+.upload-area input {
+    display: none;
+}
+
+.file-info {
+    margin-top: 15px;
+    padding: 14px;
+    border-radius: 12px;
+    background: #f0edff;
+    color: var(--primary-dark);
+    font-size: 13px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+/* Input fields */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group:last-child {
+    margin-bottom: 0;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    border: 1px solid var(--border);
+    background: #fcfcff;
+    border-radius: 11px;
+    padding: 14px 15px;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--text);
+    outline: none;
+    transition: 0.2s;
+}
+
+.form-group textarea {
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(112, 85, 232, 0.10);
+}
+
+/* Notice */
+
+.notice-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 17px;
+    background: #fff9e9;
+    border: 1px solid #f5e8bd;
+    color: #92702a;
+    border-radius: 12px;
+    margin-bottom: 22px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.notice-card i {
+    margin-top: 2px;
+}
+
+/* Main button */
+
+.check-button {
+    width: 100%;
+    border: none;
+    border-radius: 13px;
+    padding: 18px;
+    background: linear-gradient(120deg, #8065f1, #6245d4);
+    color: white;
+    font-size: 15px;
+    font-weight: 800;
+    font-family: inherit;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(112, 85, 232, 0.22);
+    transition: 0.2s;
+}
+
+.check-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 11px 25px rgba(112, 85, 232, 0.3);
+}
+
+.check-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.status-message {
+    text-align: center;
+    margin-top: 17px;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+/* Results */
+
+.result-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 27px;
+    margin-top: 25px;
+}
+
+.result-card h2 {
+    color: var(--success);
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.result-content {
+    line-height: 1.7;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .topbar {
+        padding: 0 18px;
+        height: 65px;
+    }
+
+    .brand {
+        font-size: 19px;
+    }
+
+    .page-container {
+        margin: 30px auto;
+        padding: 0 15px 40px;
+    }
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+    .upload-card {
+        padding: 19px;
+    }
+
+    .section-heading h2 {
+        font-size: 15px;
+    }
+
+    .section-heading p {
+        font-size: 12px;
+    }
+
+    .upload-area {
+        min-height: 180px;
+    }
+}
