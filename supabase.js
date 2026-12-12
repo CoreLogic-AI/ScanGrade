@@ -6,9 +6,9 @@ import { createClient } from
 // SCANGRADE - SUPABASE CONFIGURATION
 // =====================================
 
-const SUPABASE_URL = 'YOUR_SUPABASE_PROJECT_URL';
+const SUPABASE_URL = 'https://cfkczemytbxfeasdczba.supabase.co';
 
-const SUPABASE_PUBLISHABLE_KEY = 'YOUR_SUPABASE_PUBLISHABLE_KEY';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_Gjd3V3wL-5JLGn0Hx52IJw_kdmliS8R';
 
 // Initialize Supabase
 export const supabase = createClient(
