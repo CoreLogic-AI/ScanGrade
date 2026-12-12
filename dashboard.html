@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#7055E8">
+
+    <title>Dashboard | ScanGrade</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <span>ScanGrade</span>
+        </div>
+
+        <div class="sidebar-section">
+            <p class="sidebar-heading">WORKSPACE</p>
+
+            <a href="dashboard.html" class="nav-item active">
+                <i class="fa-solid fa-house"></i>
+                Overview
+            </a>
+
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-users"></i>
+                Students
+            </a>
+
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-file-lines"></i>
+                Examinations
+            </a>
+
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-file-circle-check"></i>
+                Paper Checking
+            </a>
+
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-chart-column"></i>
+                Results & Reports
+            </a>
+        </div>
+
+        <div class="sidebar-section">
+            <p class="sidebar-heading">MANAGEMENT</p>
+
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-folder-open"></i>
+                My Papers
+            </a>
+
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </div>
+
+        <div class="sidebar-bottom">
+
+            <div class="help-card">
+                <div class="help-icon">
+                    <i class="fa-solid fa-circle-question"></i>
+                </div>
+
+                <h4>Need help?</h4>
+                <p>We're here to help you get started.</p>
+            </div>
+
+            <button class="logout-button" id="logoutButton">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Sign Out
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <div class="topbar-left">
+
+                <button id="menuButton" class="menu-button">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div>
+                    <h2>Dashboard</h2>
+                    <p>Manage your examinations and evaluations.</p>
+                </div>
+
+            </div>
+
+            <div class="topbar-right">
+
+                <button class="notification-button" aria-label="Notifications">
+                    <i class="fa-regular fa-bell"></i>
+                    <span></span>
+                </button>
+
+                <div class="profile-info">
+                    <div class="avatar" id="userAvatar">T</div>
+
+                    <div class="profile-text">
+                        <h4 id="userName">Teacher</h4>
+                        <p id="userEmail">Loading...</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+
+        <section class="page-content">
+
+            <div class="welcome-banner">
+
+                <div>
+                    <span class="welcome-tag">TEACHER WORKSPACE</span>
+
+                    <h1>Welcome back, <span id="welcomeName">Teacher</span>! 👋</h1>
+
+                    <p>
+                        Here's what's happening with your examinations today.
+                    </p>
+                </div>
+
+                <button class="primary-button" id="uploadPaperButton">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    Upload Papers
+                </button>
+
+            </div>
+
+
+            <!-- STATISTICS -->
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon purple">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                    </div>
+
+                    <p>Total Students</p>
+                    <h2 id="totalStudents">0</h2>
+                    <span>Students registered</span>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon blue">
+                            <i class="fa-solid fa-file-lines"></i>
+                        </div>
+                    </div>
+
+                    <p>Total Examinations</p>
+                    <h2 id="totalExams">0</h2>
+                    <span>Examinations created</span>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon green">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                    </div>
+
+                    <p>Papers Checked</p>
+                    <h2 id="checkedPapers">0</h2>
+                    <span>Evaluations completed</span>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon orange">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                    </div>
+
+                    <p>Pending Papers</p>
+                    <h2 id="pendingPapers">0</h2>
+                    <span>Awaiting evaluation</span>
+                </div>
+
+            </div>
+
+
+            <!-- QUICK ACTIONS -->
+
+            <div class="section-heading">
+                <div>
+                    <h2>Quick Actions</h2>
+                    <p>Get started with your work.</p>
+                </div>
+            </div>
+
+
+            <div class="quick-actions">
+
+                <button class="action-card" id="createExamButton">
+                    <div class="action-icon purple">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <div>
+                        <h3>Create Examination</h3>
+                        <p>Set up a new examination.</p>
+                    </div>
+                    <i class="fa-solid fa-arrow-right action-arrow"></i>
+                </button>
+
+
+                <button class="action-card" id="addStudentButton">
+                    <div class="action-icon blue">
+                        <i class="fa-solid fa-user-plus"></i>
+                    </div>
+                    <div>
+                        <h3>Add Students</h3>
+                        <p>Manage your student list.</p>
+                    </div>
+                    <i class="fa-solid fa-arrow-right action-arrow"></i>
+                </button>
+
+
+                <button class="action-card" id="checkPaperButton">
+                    <div class="action-icon green">
+                        <i class="fa-solid fa-file-circle-check"></i>
+                    </div>
+                    <div>
+                        <h3>Check Papers</h3>
+                        <p>Evaluate uploaded answer sheets.</p>
+                    </div>
+                    <i class="fa-solid fa-arrow-right action-arrow"></i>
+                </button>
+
+            </div>
+
+
+            <!-- RECENT ACTIVITY -->
+
+            <div class="section-heading recent-heading">
+                <div>
+                    <h2>Recent Activity</h2>
+                    <p>Your latest examination activities.</p>
+                </div>
+
+                <a href="#">View all</a>
+            </div>
+
+
+            <div class="activity-card">
+
+                <div class="empty-state">
+                    <div class="empty-icon">
+                        <i class="fa-solid fa-inbox"></i>
+                    </div>
+
+                    <h3>No activity yet</h3>
+
+                    <p>
+                        Your recent examinations and paper evaluations
+                        will appear here.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <footer class="dashboard-footer">
+                © 2026 ScanGrade · Smart Paper Evaluation Platform
+            </footer>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script type="module" src="dashboard.js"></script>
+
+</body>
+</html>
