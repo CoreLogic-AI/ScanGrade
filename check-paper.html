@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Paper Checking | ScanGrade</title>
+
+    <link rel="stylesheet" href="check-paper.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <a href="dashboard.html" class="brand">
+        <span class="brand-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+        ScanGrade
+    </a>
+
+    <a href="dashboard.html" class="back-link">
+        <i class="fa-solid fa-arrow-left"></i> Dashboard
+    </a>
+</header>
+
+<main class="page-container">
+
+    <section class="page-heading">
+        <span class="eyebrow"><i class="fa-solid fa-wand-magic-sparkles"></i> GEMINI AI POWERED</span>
+        <h1>AI Paper Checking</h1>
+        <p>Upload a student's answer sheet and let ScanGrade evaluate it.</p>
+    </section>
+
+    <form id="paperForm">
+
+        <section class="upload-card">
+            <div class="section-heading">
+                <span class="step-number">01</span>
+                <div>
+                    <h2>Student's answer sheet</h2>
+                    <p>Upload the scanned handwritten answer sheet.</p>
+                </div>
+            </div>
+
+            <label for="answerSheet" class="upload-area" id="uploadArea">
+                <span class="upload-icon"><i class="fa-solid fa-cloud-arrow-up"></i></span>
+                <strong>Click to upload answer sheet</strong>
+                <span>PDF, JPG, JPEG or PNG</span>
+                <small>Choose one file</small>
+                <input type="file" id="answerSheet" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png" required>
+            </label>
+
+            <div id="fileInfo" class="file-info hidden"></div>
+        </section>
+
+        <section class="upload-card">
+            <div class="section-heading">
+                <span class="step-number">02</span>
+                <div>
+                    <h2>Exam information</h2>
+                    <p>Give Gemini the information needed to check answers accurately.</p>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" placeholder="e.g. Mathematics" required>
+            </div>
+
+            <div class="form-group">
+                <label for="questionPaper">Question paper</label>
+                <textarea id="questionPaper" rows="5" placeholder="Paste the exam questions here..." required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="markingScheme">Marking scheme / Correct answers</label>
+                <textarea id="markingScheme" rows="5" placeholder="Enter correct answers and marks for each question..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="totalMarks">Total maximum marks</label>
+                <input type="number" id="totalMarks" min="1" max="10000" placeholder="e.g. 40" required>
+            </div>
+        </section>
+
+        <section class="notice-card">
+            <i class="fa-solid fa-circle-info"></i>
+            <p>AI-generated marks are suggestions. Teachers should review the evaluation before publishing results.</p>
+        </section>
+
+        <button type="submit" id="checkButton" class="check-button">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            Check Paper with AI
+        </button>
+
+        <div id="statusMessage" class="status-message" role="status"></div>
+
+    </form>
+
+    <section id="resultSection" class="result-card hidden">
+        <h2><i class="fa-solid fa-circle-check"></i> AI Evaluation Complete</h2>
+        <div id="resultContent"></div>
+    </section>
+
+</main>
+
+<script type="module" src="check-paper.js"></script>
+
+</body>
+</html>
